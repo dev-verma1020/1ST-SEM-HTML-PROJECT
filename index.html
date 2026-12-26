@@ -1,0 +1,206 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VELUNE | Discover Your Style</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">VELUNE<span>.</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="nav-right">
+            <button class="search-btn" aria-label="Search">⌕</button>
+            <button class="cart-btn" aria-label="Shopping cart">
+                Bag (<span id="cart-count">0</span>)
+            </button>
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tagline">THE NEXT LEVEL OF SHOPPING</p>
+
+            <h1>
+                Style That<br>
+                Speaks <span>Volumes.</span>
+            </h1>
+
+            <p class="hero-description">
+                Discover products that match your lifestyle.
+                Explore a world of quality, design and innovation.
+            </p>
+
+            <a href="#products" class="shop-btn">
+                Explore Collection →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900"
+                alt="Premium fashion collection">
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories" id="categories">
+
+        <div class="section-heading">
+            <p>EXPLORE OUR WORLD</p>
+            <h2>Shop By Category</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                     alt="Headphones">
+                <h3>Electronics</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                     alt="Watch">
+                <h3>Accessories</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                     alt="Shoes">
+                <h3>Footwear</h3>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products" id="products">
+
+        <div class="section-heading">
+            <p>HANDPICKED FOR YOU</p>
+            <h2>Featured Products</h2>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                     alt="Wireless headphones">
+
+                <div class="product-info">
+                    <h3>Wireless Headphones</h3>
+                    <p>₹2,499</p>
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                     alt="Classic watch">
+
+                <div class="product-info">
+                    <h3>Classic Watch</h3>
+                    <p>₹3,999</p>
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+                     alt="Running shoes">
+
+                <div class="product-info">
+                    <h3>Running Shoes</h3>
+                    <p>₹2,999</p>
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600"
+                     alt="Camera">
+
+                <div class="product-info">
+                    <h3>Vintage Camera</h3>
+                    <p>₹5,499</p>
+                    <button class="add-btn" onclick="addToCart()">
+                        Add to Bag
+                    </button>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <p>MORE THAN JUST SHOPPING</p>
+
+        <h2>Welcome to VELUNE.</h2>
+
+        <p>
+            We believe shopping should be simple, inspiring
+            and exciting. Discover your favourites with VELUNE.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>VELUNE<span>.</span></h2>
+
+        <p>Discover. Explore. Own.</p>
+
+        <p class="copyright">
+            © 2026 VELUNE -BY DEV All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
